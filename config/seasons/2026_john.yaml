@@ -27,7 +27,7 @@ seasons:
       - name: Meet 2
         start: Dec 5 2026 10 AM PDT
         new_material: John 7-9
-        deadline: 4
+        deadline: 0
         host:
             name: Coeur d'Alene Classical Christian School
             url: https://classicalchristian.com
