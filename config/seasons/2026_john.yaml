@@ -36,6 +36,7 @@ seasons:
       - name: Meet 3
         start: Jan 16 2027 9 AM PST
         new_material: John 10-12
+        deadline: 7
         host:
             name: Bridge Bible Fellowship East
             url: https://bridgebibleeast.org
